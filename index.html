@@ -1,0 +1,587 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Roseli Judith Podologia | Cuidado especializado para os seus pés — Palhoça/SC</title>
+<meta name="description" content="Sofrendo com unha encravada, micose ou dor nos pés? Roseli Judith, podóloga em Palhoça (Praia de Fora), cuida com atenção especial a idosos e diabéticos. Agende pelo WhatsApp.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --cream:#FBF7F1;
+    --cream-deep:#F3EBDF;
+    --sage:#8FA98A;
+    --sage-deep:#6E8A6A;
+    --terracotta:#C1694F;
+    --terracotta-deep:#A8543C;
+    --ink:#3B362F;
+    --ink-soft:#6B655B;
+    --line:#E2D5C2;
+    --white:#FFFFFF;
+  }
+
+  *{box-sizing:border-box;margin:0;padding:0;}
+
+  html{scroll-behavior:smooth;}
+
+  body{
+    font-family:'Montserrat',sans-serif;
+    font-size:18px;
+    line-height:1.65;
+    color:var(--ink);
+    background:var(--cream);
+    -webkit-font-smoothing:antialiased;
+  }
+
+  h1,h2,h3,h4{
+    font-family:'Libre Baskerville',serif;
+    font-weight:700;
+    line-height:1.25;
+    color:var(--ink);
+  }
+
+  img,svg{display:block;max-width:100%;}
+
+  a{color:inherit;text-decoration:none;}
+
+  .container{
+    max-width:1140px;
+    margin:0 auto;
+    padding:0 28px;
+  }
+
+  .eyebrow{
+    font-family:'Montserrat',sans-serif;
+    font-weight:700;
+    font-size:15px;
+    letter-spacing:.14em;
+    text-transform:uppercase;
+    color:var(--sage-deep);
+  }
+
+  /* Buttons */
+  .btn{
+    display:inline-flex;
+    align-items:center;
+    gap:10px;
+    font-family:'Montserrat',sans-serif;
+    font-weight:700;
+    font-size:18px;
+    padding:16px 30px;
+    border-radius:50px;
+    transition:transform .15s ease, box-shadow .15s ease, background .15s ease;
+    cursor:pointer;
+    border:none;
+    line-height:1;
+  }
+  .btn-primary{
+    background:var(--terracotta);
+    color:var(--white);
+    box-shadow:0 8px 22px rgba(193,105,79,.35);
+  }
+  .btn-primary:hover{background:var(--terracotta-deep); transform:translateY(-2px);}
+  .btn-outline{
+    background:transparent;
+    color:var(--sage-deep);
+    border:2px solid var(--sage);
+    padding:14px 28px;
+  }
+  .btn-outline:hover{background:var(--sage); color:var(--white);}
+  .btn svg{width:22px;height:22px;flex-shrink:0;}
+
+  /* ---------- HEADER ---------- */
+  header{
+    position:sticky;
+    top:0;
+    z-index:100;
+    background:rgba(251,247,241,.94);
+    backdrop-filter:blur(6px);
+    border-bottom:1px solid var(--line);
+  }
+  .header-inner{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    padding:16px 28px;
+    max-width:1140px;
+    margin:0 auto;
+    gap:16px;
+  }
+  .logo{
+    font-family:'Libre Baskerville',serif;
+    font-weight:700;
+    font-size:23px;
+    color:var(--ink);
+    display:flex;
+    flex-direction:column;
+    line-height:1.15;
+  }
+  .logo span{
+    font-family:'Montserrat',sans-serif;
+    font-weight:500;
+    font-size:13px;
+    letter-spacing:.12em;
+    text-transform:uppercase;
+    color:var(--sage-deep);
+  }
+  .header-cta .btn{padding:13px 24px; font-size:16px;}
+
+  /* ---------- HERO ---------- */
+  .hero{
+    padding:64px 0 56px;
+    background:linear-gradient(180deg, var(--cream) 0%, var(--cream-deep) 100%);
+    overflow:hidden;
+  }
+  .hero-grid{
+    display:grid;
+    grid-template-columns:1.05fr .95fr;
+    gap:56px;
+    align-items:center;
+  }
+  .hero h1{
+    font-size:44px;
+    margin-bottom:22px;
+  }
+  .hero h1 em{
+    font-style:italic;
+    color:var(--terracotta);
+  }
+  .hero p.lead{
+    font-size:20px;
+    color:var(--ink-soft);
+    margin-bottom:30px;
+    max-width:520px;
+  }
+  .hero-badge{
+    margin-top:26px;
+    display:flex;
+    align-items:center;
+    gap:10px;
+    font-size:16px;
+    color:var(--ink-soft);
+  }
+  .hero-badge svg{width:20px;height:20px;flex-shrink:0;color:var(--sage-deep);}
+
+  .hero-art{
+    position:relative;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+  }
+  .hero-art svg{width:100%;height:auto;max-width:420px;}
+
+  /* ---------- TRUST STRIP ---------- */
+  .trust-strip{
+    background:var(--sage);
+    color:var(--white);
+    padding:16px 0;
+    text-align:center;
+    font-size:16px;
+    font-weight:500;
+    letter-spacing:.02em;
+  }
+  .trust-strip strong{font-weight:700;}
+
+  /* ---------- SECTION GENERIC ---------- */
+  section{padding:76px 0;}
+  .section-head{
+    text-align:center;
+    max-width:680px;
+    margin:0 auto 48px;
+  }
+  .section-head h2{font-size:34px; margin-top:12px;}
+  .section-head p{font-size:18px; color:var(--ink-soft); margin-top:14px;}
+
+  /* ---------- PAIN POINTS ---------- */
+  .pain-list{
+    display:grid;
+    grid-template-columns:repeat(5,1fr);
+    gap:20px;
+  }
+  .pain-card{
+    background:var(--white);
+    border:1px solid var(--line);
+    border-radius:18px;
+    padding:26px 18px;
+    text-align:center;
+  }
+  .pain-card svg{width:44px;height:44px;margin:0 auto 14px;color:var(--terracotta);}
+  .pain-card p{font-size:16.5px; color:var(--ink); font-weight:500; line-height:1.4;}
+
+  /* ---------- SERVICES ---------- */
+  .services{background:var(--cream-deep);}
+  .services-grid{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:18px;
+  }
+  .service-item{
+    background:var(--white);
+    border-radius:16px;
+    padding:24px 20px;
+    display:flex;
+    align-items:center;
+    gap:14px;
+    border:1px solid var(--line);
+  }
+  .service-item svg{width:30px;height:30px;flex-shrink:0;color:var(--sage-deep);}
+  .service-item p{font-size:17px;font-weight:600;}
+
+  /* ---------- DIFFERENTIATOR ---------- */
+  .diff{
+    display:grid;
+    grid-template-columns:.9fr 1.1fr;
+    gap:56px;
+    align-items:center;
+  }
+  .diff-art svg{width:100%;max-width:380px;margin:0 auto;}
+  .diff h2{font-size:32px;margin-bottom:18px;}
+  .diff p.lead{font-size:19px;color:var(--ink-soft);margin-bottom:26px;}
+  .diff-tags{display:flex;flex-wrap:wrap;gap:12px;}
+  .diff-tag{
+    background:var(--white);
+    border:1px solid var(--line);
+    border-radius:50px;
+    padding:10px 20px;
+    font-size:16px;
+    font-weight:600;
+    color:var(--sage-deep);
+  }
+
+  /* ---------- FINAL CTA ---------- */
+  .final-cta{
+    background:var(--sage-deep);
+    color:var(--white);
+    text-align:center;
+    border-radius:28px;
+    margin:0 28px;
+    padding:64px 28px;
+  }
+  .final-cta-inner{max-width:640px;margin:0 auto;}
+  .final-cta h2{color:var(--white);font-size:34px;margin-bottom:16px;}
+  .final-cta p{font-size:19px;margin-bottom:32px;opacity:.95;}
+  .final-cta .btn-primary{box-shadow:0 8px 22px rgba(0,0,0,.2);}
+
+  /* ---------- FOOTER ---------- */
+  footer{padding:76px 0 40px;}
+  .footer-grid{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:48px;
+    align-items:start;
+    margin-bottom:40px;
+  }
+  .footer-info h3{font-size:26px;margin-bottom:18px;}
+  .footer-row{
+    display:flex;
+    align-items:flex-start;
+    gap:12px;
+    margin-bottom:16px;
+    font-size:17px;
+    color:var(--ink-soft);
+  }
+  .footer-row svg{width:22px;height:22px;flex-shrink:0;color:var(--terracotta);margin-top:2px;}
+  .footer-row a{font-weight:600;color:var(--ink);}
+  .footer-row a:hover{color:var(--terracotta);}
+  .map-wrap{
+    border-radius:18px;
+    overflow:hidden;
+    border:1px solid var(--line);
+    height:280px;
+  }
+  .map-wrap iframe{width:100%;height:100%;border:0;}
+  .footer-bottom{
+    border-top:1px solid var(--line);
+    padding-top:26px;
+    text-align:center;
+    font-size:14.5px;
+    color:var(--ink-soft);
+  }
+
+  /* ---------- FLOATING WHATSAPP BUTTON ---------- */
+  .float-wa{
+    position:fixed;
+    bottom:24px;
+    right:24px;
+    z-index:200;
+    display:flex;
+    align-items:center;
+    gap:10px;
+    background:#25D366;
+    color:#fff;
+    padding:16px 22px;
+    border-radius:50px;
+    font-weight:700;
+    font-size:17px;
+    box-shadow:0 10px 28px rgba(37,211,102,.45);
+    animation:pulse-wa 2.6s ease-in-out infinite;
+  }
+  .float-wa svg{width:26px;height:26px;flex-shrink:0;}
+  @keyframes pulse-wa{
+    0%,100%{transform:scale(1);}
+    50%{transform:scale(1.045);}
+  }
+
+  @media(prefers-reduced-motion:reduce){
+    *{animation:none!important;transition:none!important;}
+  }
+
+  /* ---------- RESPONSIVE ---------- */
+  @media(max-width:900px){
+    .hero-grid{grid-template-columns:1fr;}
+    .hero-art{order:-1; max-width:280px; margin:0 auto;}
+    .pain-list{grid-template-columns:repeat(2,1fr);}
+    .services-grid{grid-template-columns:repeat(2,1fr);}
+    .diff{grid-template-columns:1fr;}
+    .diff-art{order:-1;}
+    .footer-grid{grid-template-columns:1fr;}
+    .hero h1{font-size:34px;}
+    .final-cta{margin:0 16px;padding:48px 22px;}
+  }
+  @media(max-width:520px){
+    body{font-size:17px;}
+    .pain-list{grid-template-columns:1fr 1fr;}
+    .services-grid{grid-template-columns:1fr;}
+    .header-cta .btn span.full{display:none;}
+    .float-wa span.full{display:none;}
+    .float-wa{padding:16px;border-radius:50%;}
+  }
+</style>
+</head>
+<body>
+
+<!-- ================= HEADER ================= -->
+<header>
+  <div class="header-inner">
+    <div class="logo">Roseli Judith
+      <span>Podologia · Palhoça</span>
+    </div>
+    <div class="header-cta">
+      <a class="btn btn-primary" href="https://api.whatsapp.com/send?phone=554884250071&text=Ol%C3%A1%21%20Vim%20pelo%20site%20e%20gostaria%20de%20agendar%20uma%20avalia%C3%A7%C3%A3o." target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.5 14.4c-.3-.1-1.7-.8-2-.9-.3-.1-.5-.1-.7.1-.2.3-.8.9-.9 1.1-.2.2-.3.2-.6.1-.3-.1-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6.1-.1.3-.3.4-.5.1-.1.2-.3.3-.4.1-.2 0-.4 0-.5C10.9 9.6 10.3 8.2 10 7.6c-.2-.5-.5-.4-.7-.4h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.4s1 2.8 1.2 3c.1.2 2 3.1 4.9 4.3.7.3 1.2.5 1.6.6.7.2 1.3.2 1.8.1.5-.1 1.7-.7 1.9-1.3.2-.7.2-1.2.2-1.3-.1-.2-.3-.2-.6-.4z"/><path d="M12 2C6.5 2 2 6.5 2 12c0 1.9.5 3.6 1.4 5.1L2 22l5.1-1.3c1.4.8 3.1 1.2 4.9 1.2 5.5 0 10-4.5 10-10S17.5 2 12 2zm0 18.2c-1.6 0-3.1-.4-4.4-1.2l-.3-.2-3.1.8.8-3-.2-.3C4 14.9 3.6 13.5 3.6 12c0-4.6 3.8-8.4 8.4-8.4s8.4 3.8 8.4 8.4-3.8 8.2-8.4 8.2z"/></svg>
+        <span class="full">Agendar no WhatsApp</span>
+      </a>
+    </div>
+  </div>
+</header>
+
+<!-- ================= HERO ================= -->
+<section class="hero">
+  <div class="container hero-grid">
+    <div class="hero-copy">
+      <p class="eyebrow">Podóloga em Palhoça · Praia de Fora</p>
+      <h1>Dor no pé, unha encravada ou micose que <em>não passam</em>?</h1>
+      <p class="lead">A Roseli Judith cuida dos seus pés com técnica, calma e atenção redobrada — especialmente se você é idoso(a) ou tem diabetes. Chega de conviver com desconforto.</p>
+      <a class="btn btn-primary" href="https://api.whatsapp.com/send?phone=554884250071&text=Ol%C3%A1%21%20Gostaria%20de%20agendar%20uma%20avalia%C3%A7%C3%A3o." target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.5 14.4c-.3-.1-1.7-.8-2-.9-.3-.1-.5-.1-.7.1-.2.3-.8.9-.9 1.1-.2.2-.3.2-.6.1-.3-.1-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6.1-.1.3-.3.4-.5.1-.1.2-.3.3-.4.1-.2 0-.4 0-.5C10.9 9.6 10.3 8.2 10 7.6c-.2-.5-.5-.4-.7-.4h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.4s1 2.8 1.2 3c.1.2 2 3.1 4.9 4.3.7.3 1.2.5 1.6.6.7.2 1.3.2 1.8.1.5-.1 1.7-.7 1.9-1.3.2-.7.2-1.2.2-1.3-.1-.2-.3-.2-.6-.4z"/><path d="M12 2C6.5 2 2 6.5 2 12c0 1.9.5 3.6 1.4 5.1L2 22l5.1-1.3c1.4.8 3.1 1.2 4.9 1.2 5.5 0 10-4.5 10-10S17.5 2 12 2zm0 18.2c-1.6 0-3.1-.4-4.4-1.2l-.3-.2-3.1.8.8-3-.2-.3C4 14.9 3.6 13.5 3.6 12c0-4.6 3.8-8.4 8.4-8.4s8.4 3.8 8.4 8.4-3.8 8.2-8.4 8.2z"/></svg>
+        Agendar avaliação pelo WhatsApp
+      </a>
+      <div class="hero-badge">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 21s-7-6.2-9-10.6C1.3 6.7 3.5 3 7.4 3c2 0 3.6 1.1 4.6 2.7C13 3.1 14.6 3 16.6 3c3.9 0 6.1 3.7 4.4 7.4C19 14.8 12 21 12 21z"/></svg>
+        Atendimento especializado em Palhoça — Praia de Fora, SC
+      </div>
+    </div>
+    <div class="hero-art">
+      <svg viewBox="0 0 400 420" xmlns="http://www.w3.org/2000/svg">
+        <circle cx="200" cy="210" r="190" fill="var(--sage)" opacity="0.15"/>
+        <circle cx="200" cy="210" r="140" fill="var(--terracotta)" opacity="0.10"/>
+        <!-- stylized foot silhouette -->
+        <g transform="translate(115,90)">
+          <path d="M95 0c-14 0-22 12-24 26-2 13 2 24 4 36 2 11 0 20-8 30-14 18-30 32-38 54-8 22-4 48 14 62 16 13 38 16 58 12 26-5 46-22 56-46 8-19 8-40 6-60-2-16-6-31-4-47 2-15 10-27 8-42-2-14-14-25-28-25-8 0-16 3-22 0-6-3-10 0-22 0z"
+            fill="var(--sage-deep)" opacity="0.9"/>
+          <!-- toes -->
+          <circle cx="70" cy="14" r="11" fill="var(--sage-deep)"/>
+          <circle cx="92" cy="8" r="10" fill="var(--sage-deep)"/>
+          <circle cx="112" cy="10" r="9" fill="var(--sage-deep)"/>
+          <circle cx="130" cy="16" r="8" fill="var(--sage-deep)"/>
+          <circle cx="145" cy="26" r="7" fill="var(--sage-deep)"/>
+          <!-- gentle care spark -->
+          <g transform="translate(20,150)">
+            <path d="M0 20 C0 8 10 0 22 0 C34 0 44 8 44 20 C44 32 22 48 22 48 C22 48 0 32 0 20Z" fill="var(--terracotta)" opacity="0.85"/>
+          </g>
+        </g>
+        <!-- small leaf accents (holistic care) -->
+        <g transform="translate(300,60)" opacity="0.8">
+          <path d="M0 20c0-11 9-20 20-20s20 9 20 20-20 30-20 30S0 31 0 20z" fill="var(--sage)"/>
+        </g>
+        <g transform="translate(40,300)" opacity="0.7">
+          <path d="M0 14c0-8 6-14 14-14s14 6 14 14-14 20-14 20S0 22 0 14z" fill="var(--terracotta)" opacity="0.5"/>
+        </g>
+      </svg>
+    </div>
+  </div>
+</section>
+
+<!-- ================= TRUST STRIP ================= -->
+<div class="trust-strip">
+  <strong>Atendimento humanizado</strong> · foco especial em <strong>idosos e diabéticos</strong> · Praia de Fora, Palhoça/SC
+</div>
+
+<!-- ================= PAIN POINTS ================= -->
+<section id="sintomas">
+  <div class="container">
+    <div class="section-head">
+      <p class="eyebrow">Você se identifica?</p>
+      <h2>Sinais de que os seus pés pedem cuidado</h2>
+      <p>Muita gente convive anos com esses incômodos achando que "é assim mesmo". Não precisa ser.</p>
+    </div>
+    <div class="pain-list">
+      <div class="pain-card">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 2v20M6 8l6-6 6 6"/><circle cx="12" cy="16" r="4"/></svg>
+        <p>Unha encravada que dói a cada passo</p>
+      </div>
+      <div class="pain-card">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M9 10h.01M15 10h.01M8 15c1.3 1 2.7 1.5 4 1.5s2.7-.5 4-1.5"/></svg>
+        <p>Micose ou fungo na unha que não passa</p>
+      </div>
+      <div class="pain-card">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 16c2-6 4-10 8-10s6 4 8 10"/><path d="M2 20h20"/></svg>
+        <p>Calos, rachaduras e fissuras nos pés</p>
+      </div>
+      <div class="pain-card">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 3a9 9 0 100 18 9 9 0 000-18z"/><path d="M12 7v5l3 3"/></svg>
+        <p>Cuidado redobrado por causa da diabetes</p>
+      </div>
+      <div class="pain-card">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 18c3-9 6-13 9-13s6 4 9 13"/><path d="M3 18h18"/></svg>
+        <p>Frieiras e chulé que voltam sempre</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= SERVICES ================= -->
+<section class="services" id="servicos">
+  <div class="container">
+    <div class="section-head">
+      <p class="eyebrow">Tratamentos</p>
+      <h2>Podologia completa, para cada tipo de queixa</h2>
+    </div>
+    <div class="services-grid">
+      <div class="service-item">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 2v20M6 8l6-6 6 6"/></svg>
+        <p>Unhas encravadas</p>
+      </div>
+      <div class="service-item">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M9 10h.01M15 10h.01"/></svg>
+        <p>Fungos e micoses</p>
+      </div>
+      <div class="service-item">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="6"/></svg>
+        <p>Calos</p>
+      </div>
+      <div class="service-item">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 3v6M12 15v6M3 12h6M15 12h6"/></svg>
+        <p>Verrugas</p>
+      </div>
+      <div class="service-item">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 18c3-9 6-13 9-13s6 4 9 13"/></svg>
+        <p>Chulé</p>
+      </div>
+      <div class="service-item">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 14c2-6 6-10 8-10s6 4 8 10"/></svg>
+        <p>Frieiras</p>
+      </div>
+      <div class="service-item">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 16c2-6 4-10 8-10s6 4 8 10"/></svg>
+        <p>Rachaduras nos pés</p>
+      </div>
+      <div class="service-item">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 2l2 6h6l-5 4 2 6-5-4-5 4 2-6-5-4h6z"/></svg>
+        <p>Fissuras</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= DIFERENCIAL ================= -->
+<section id="diferencial">
+  <div class="container diff">
+    <div class="diff-art">
+      <svg viewBox="0 0 320 320" xmlns="http://www.w3.org/2000/svg">
+        <circle cx="160" cy="160" r="150" fill="var(--sage)" opacity="0.12"/>
+        <circle cx="160" cy="160" r="105" fill="var(--terracotta)" opacity="0.10"/>
+        <g stroke="var(--sage-deep)" stroke-width="2" fill="none" opacity="0.55">
+          <circle cx="160" cy="160" r="70"/>
+          <circle cx="160" cy="160" r="45"/>
+        </g>
+        <circle cx="160" cy="160" r="14" fill="var(--terracotta)"/>
+        <g fill="var(--sage-deep)">
+          <circle cx="160" cy="60" r="7"/>
+          <circle cx="252" cy="110" r="7"/>
+          <circle cx="252" cy="210" r="7"/>
+          <circle cx="160" cy="260" r="7"/>
+          <circle cx="68" cy="210" r="7"/>
+          <circle cx="68" cy="110" r="7"/>
+        </g>
+      </svg>
+    </div>
+    <div class="diff-copy">
+      <p class="eyebrow">Diferencial Roseli Judith</p>
+      <h2>Muito além da podologia convencional</h2>
+      <p class="lead">Aqui o cuidado com os pés é também cuidado com o corpo inteiro. Além dos tratamentos clínicos, oferecemos técnicas complementares que ajudam a relaxar, aliviar tensões e trazer bem-estar de verdade.</p>
+      <div class="diff-tags">
+        <span class="diff-tag">Reflexologia podal</span>
+        <span class="diff-tag">Laserterapia</span>
+        <span class="diff-tag">Massagem com ventosas</span>
+        <span class="diff-tag">Pedras e velas quentes</span>
+        <span class="diff-tag">Barras de Access</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= FINAL CTA ================= -->
+<section>
+  <div class="final-cta">
+    <div class="final-cta-inner">
+      <h2>Seus pés não precisam esperar mais.</h2>
+      <p>Marque sua avaliação com a Roseli Judith e comece a cuidar da sua saúde e do seu bem-estar hoje mesmo.</p>
+      <a class="btn btn-primary" href="https://api.whatsapp.com/send?phone=554884250071&text=Ol%C3%A1%21%20Gostaria%20de%20agendar%20uma%20avalia%C3%A7%C3%A3o." target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.5 14.4c-.3-.1-1.7-.8-2-.9-.3-.1-.5-.1-.7.1-.2.3-.8.9-.9 1.1-.2.2-.3.2-.6.1-.3-.1-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6.1-.1.3-.3.4-.5.1-.1.2-.3.3-.4.1-.2 0-.4 0-.5C10.9 9.6 10.3 8.2 10 7.6c-.2-.5-.5-.4-.7-.4h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.4s1 2.8 1.2 3c.1.2 2 3.1 4.9 4.3.7.3 1.2.5 1.6.6.7.2 1.3.2 1.8.1.5-.1 1.7-.7 1.9-1.3.2-.7.2-1.2.2-1.3-.1-.2-.3-.2-.6-.4z"/><path d="M12 2C6.5 2 2 6.5 2 12c0 1.9.5 3.6 1.4 5.1L2 22l5.1-1.3c1.4.8 3.1 1.2 4.9 1.2 5.5 0 10-4.5 10-10S17.5 2 12 2zm0 18.2c-1.6 0-3.1-.4-4.4-1.2l-.3-.2-3.1.8.8-3-.2-.3C4 14.9 3.6 13.5 3.6 12c0-4.6 3.8-8.4 8.4-8.4s8.4 3.8 8.4 8.4-3.8 8.2-8.4 8.2z"/></svg>
+        Falar com a Roseli no WhatsApp
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ================= FOOTER ================= -->
+<footer id="contato">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-info">
+        <h3>Roseli Judith Podologia</h3>
+        <div class="footer-row">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 21s-7-6.2-9-10.6C1.3 6.7 3.5 3 7.4 3c2 0 3.6 1.1 4.6 2.7C13 3.1 14.6 3 16.6 3c3.9 0 6.1 3.7 4.4 7.4C19 14.8 12 21 12 21z"/></svg>
+          <span>R. Arcanjo Cândido da Silva, 3556 — sala 02<br>Praia de Fora, Palhoça — SC, 88138-300</span>
+        </div>
+        <div class="footer-row">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.5 14.4c-.3-.1-1.7-.8-2-.9-.3-.1-.5-.1-.7.1-.2.3-.8.9-.9 1.1-.2.2-.3.2-.6.1-.3-.1-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6.1-.1.3-.3.4-.5.1-.1.2-.3.3-.4.1-.2 0-.4 0-.5C10.9 9.6 10.3 8.2 10 7.6c-.2-.5-.5-.4-.7-.4h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.4s1 2.8 1.2 3c.1.2 2 3.1 4.9 4.3.7.3 1.2.5 1.6.6.7.2 1.3.2 1.8.1.5-.1 1.7-.7 1.9-1.3.2-.7.2-1.2.2-1.3-.1-.2-.3-.2-.6-.4z"/><path d="M12 2C6.5 2 2 6.5 2 12c0 1.9.5 3.6 1.4 5.1L2 22l5.1-1.3c1.4.8 3.1 1.2 4.9 1.2 5.5 0 10-4.5 10-10S17.5 2 12 2zm0 18.2c-1.6 0-3.1-.4-4.4-1.2l-.3-.2-3.1.8.8-3-.2-.3C4 14.9 3.6 13.5 3.6 12c0-4.6 3.8-8.4 8.4-8.4s8.4 3.8 8.4 8.4-3.8 8.2-8.4 8.2z"/></svg>
+          <a href="https://api.whatsapp.com/send?phone=554884250071&text=Ol%C3%A1%21%20Gostaria%20de%20agendar%20uma%20avalia%C3%A7%C3%A3o." target="_blank" rel="noopener">(48) 8425-0071 — WhatsApp</a>
+        </div>
+        <div class="footer-row">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1"/></svg>
+          <a href="https://www.instagram.com/roselijudithpodologia/" target="_blank" rel="noopener">@roselijudithpodologia</a>
+        </div>
+        <a class="btn btn-outline" style="margin-top:12px;" href="https://api.whatsapp.com/send?phone=554884250071&text=Ol%C3%A1%21%20Gostaria%20de%20agendar%20uma%20avalia%C3%A7%C3%A3o." target="_blank" rel="noopener">Agendar avaliação</a>
+      </div>
+      <div class="map-wrap">
+        <iframe src="https://maps.google.com/maps?q=R.%20Arcanjo%20C%C3%A2ndido%20da%20Silva%2C%203556%2C%20Praia%20de%20Fora%2C%20Palho%C3%A7a%20-%20SC%2C%2088138-300&t=m&z=16&output=embed" loading="lazy" allowfullscreen title="Localização Roseli Judith Podologia"></iframe>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      © 2026 Roseli Judith Podologia — Praia de Fora, Palhoça/SC. Todos os direitos reservados.
+    </div>
+  </div>
+</footer>
+
+<!-- ================= FLOATING WHATSAPP ================= -->
+<a class="float-wa" href="https://api.whatsapp.com/send?phone=554884250071&text=Ol%C3%A1%21%20Gostaria%20de%20agendar%20uma%20avalia%C3%A7%C3%A3o." target="_blank" rel="noopener" aria-label="Agendar pelo WhatsApp">
+  <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.5 14.4c-.3-.1-1.7-.8-2-.9-.3-.1-.5-.1-.7.1-.2.3-.8.9-.9 1.1-.2.2-.3.2-.6.1-.3-.1-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6.1-.1.3-.3.4-.5.1-.1.2-.3.3-.4.1-.2 0-.4 0-.5C10.9 9.6 10.3 8.2 10 7.6c-.2-.5-.5-.4-.7-.4h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.4s1 2.8 1.2 3c.1.2 2 3.1 4.9 4.3.7.3 1.2.5 1.6.6.7.2 1.3.2 1.8.1.5-.1 1.7-.7 1.9-1.3.2-.7.2-1.2.2-1.3-.1-.2-.3-.2-.6-.4z"/><path d="M12 2C6.5 2 2 6.5 2 12c0 1.9.5 3.6 1.4 5.1L2 22l5.1-1.3c1.4.8 3.1 1.2 4.9 1.2 5.5 0 10-4.5 10-10S17.5 2 12 2zm0 18.2c-1.6 0-3.1-.4-4.4-1.2l-.3-.2-3.1.8.8-3-.2-.3C4 14.9 3.6 13.5 3.6 12c0-4.6 3.8-8.4 8.4-8.4s8.4 3.8 8.4 8.4-3.8 8.2-8.4 8.2z"/></svg>
+  <span class="full">Agendar no WhatsApp</span>
+</a>
+
+</body>
+</html>
